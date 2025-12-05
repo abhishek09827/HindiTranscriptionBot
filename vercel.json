@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/telegram.js": {
+      "memory": 512,
+      "maxDuration": 30
+    }
+  }
+}
+
+
